@@ -22,6 +22,7 @@ namespace WinFormsApp1
             else
             {
                 MessageBox.Show("Привет, " + name + "!", "Приветствие");
+                textBox1.Clear();
             }
         }
     }
